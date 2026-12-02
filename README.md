@@ -1,4 +1,4 @@
-# AimPay
+# AimPay.io
 <!DOCTYPE html>
 <html lang="ru" data-color="purple" data-style="neon">
 <head>
